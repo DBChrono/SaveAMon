@@ -1,0 +1,37 @@
+item_id,item_name,category,effect
+17,Potion,healing,Restores 20 HP.
+18,Antidote,status-cures,Cures poison.
+19,Burn Heal,status-cures,Cures a burn.
+20,Ice Heal,status-cures,Cures freezing.
+21,Awakening,status-cures,Cures sleep.
+22,Paralyze Heal,status-cures,Cures paralysis.
+23,Full Restore,healing,Restores HP to full and cures any status ailment and confusion.
+24,Max Potion,healing,Restores HP to full.
+25,Hyper Potion,healing,Restores 200 HP.
+26,Super Potion,healing,Restores 50 HP.
+27,Full Heal,status-cures,Cures any status ailment and confusion.
+28,Revive,revival,Revives with half HP.
+29,Max Revive,revival,Revives with full HP.
+30,Fresh Water,healing,Restores 50 HP.
+31,Soda Pop,healing,Restores 60 HP.
+32,Lemonade,healing,Restores 80 HP.
+33,Moomoo Milk,healing,Restores 100 HP.
+34,Energy Powder,healing,"Restores 50 HP, but lowers happiness."
+35,Energy Root,healing,"Restores 200 HP, but lowers happiness."
+36,Heal Powder,status-cures,"Cures any status ailment, but lowers happiness."
+37,Revival Herb,revival,"Revives with full HP, but lowers happiness."
+38,Ether,pp-recovery,Restores 10 PP for one move.
+39,Max Ether,pp-recovery,Restores PP to full for one move.
+40,Elixir,pp-recovery,Restores 10 PP for each move.
+41,Max Elixir,pp-recovery,Restores PP to full for each move.
+42,Lava Cookie,status-cures,Cures any status ailment and confusion.
+43,Berry Juice,healing,Restores 20 HP.
+44,Sacred Ash,revival,Revives all fainted Pokémon with full HP.
+54,Old Gateau,status-cures,Cures any status ailment and confusion.
+567,Sweet Heart,healing,Restores 20 HP.
+632,Casteliacone,status-cures,Cures any status ailment and confusion.
+728,Lumiose Galette,status-cures,Cures all major status ailments and confusion.
+765,Shalour Sable,status-cures,Cures any major status ailment and confusion.
+888,Big Malasada,status-cures,Cures major status ailments and confusion.
+1039,Pewter Crunchies,status-cures,
+1630,Max Honey,revival,
